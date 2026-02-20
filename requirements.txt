@@ -1,0 +1,26 @@
+# Comprobante Analyzer API - Requirements
+# ========================================
+# Instalar con: pip install -r requirements.txt --break-system-packages
+
+# Web Framework (se usa Flask por disponibilidad offline; FastAPI también soportado)
+Flask>=3.0.0
+
+# Servidor WSGI/ASGI alternativo (opcional - FastAPI)
+# fastapi>=0.110.0
+# uvicorn[standard]>=0.27.0
+# python-multipart>=0.0.9
+
+# OCR
+pytesseract>=0.3.10
+pdf2image>=1.17.0       # Requiere: apt install poppler-utils
+
+# Computer Vision & Procesamiento de imagen
+Pillow>=10.0.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Utilidades
+pathlib>=1.0.1
